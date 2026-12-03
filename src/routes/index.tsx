@@ -10,7 +10,6 @@ import {
   Clock3,
   HeartHandshake,
   Lightbulb,
-  MessageCircle,
   Play,
   ShieldCheck,
   Sparkles,
