@@ -92,6 +92,9 @@ const faqs = [
   ["E se eu não gostar?", "Você tem 7 dias de garantia. Se o material não for o que esperava, pode solicitar o reembolso dentro desse prazo."],
 ];
 
+
+const testimonialPortraits = "data:image/webp;base64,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";
+
 function SectionHeading({
   eyebrow,
   title,
@@ -283,6 +286,34 @@ function Index() {
         </div>
       </section>
 
+      <section id="depoimentos" className="bg-[#f0f6f0] px-5 py-20 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-7xl">
+          <SectionHeading eyebrow="Experiências de líderes" title="Quem já aplica, recomenda" description="Veja como o material pode ajudar na preparação dos encontros e na participação dos jovens." />
+          <div className="mb-8 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-3 text-center text-xs leading-5 text-amber-900">
+            Retratos ilustrativos gerados por IA — não representam a aparência real das pessoas citadas. Publique os relatos somente se forem experiências reais e autorizadas.
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {[
+              { quote: "Eu passava a semana inteira pensando no que fazer. Agora escolho a dinâmica na sexta e chego tranquilo no culto. Os jovens estão participando muito mais.", name: "Alisson Rodrigues", role: "Líder de jovens", city: "Campo Grande", position: "0% 0%" },
+              { quote: "O que mais gostei foi a organização por objetivo. Preciso de um quebra-gelo? Está ali. De algo para reflexão? Também.", name: "Bianca", role: "Auxiliar de jovens", city: "Brasília", position: "100% 0%" },
+              { quote: "Estou começando no ministério e tinha medo de errar. As dinâmicas são simples de aplicar e o grupo adorou.", name: "Lucas Andrade", role: "Líder de célula", city: "São Paulo", position: "0% 100%" },
+              { quote: "O planejador anual foi um presente. Pela primeira vez tenho o ano todo organizado.", name: "Edivaldo", role: "Pastor de jovens", city: "Goiânia", position: "100% 100%" },
+            ].map((item) => (
+              <article key={item.name} className="flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                <div className="mb-5 flex items-center gap-4">
+                  <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border-2 border-emerald-100 bg-emerald-50">
+                    <img src={testimonialPortraits} alt="Retrato ilustrativo gerado por IA" className="absolute h-[200%] w-[200%] max-w-none object-cover" style={{ left: item.position.startsWith("100") ? "-100%" : "0", top: item.position.endsWith("100%") ? "-100%" : "0" }} />
+                  </div>
+                  <div><strong className="block text-sm font-black text-slate-950">{item.name}</strong><span className="mt-1 block text-xs leading-5 text-slate-500">{item.role}<br />{item.city}</span></div>
+                </div>
+                <div className="mb-3 flex gap-1 text-amber-400" aria-label="Depoimento"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                <p className="flex-1 text-sm leading-7 text-slate-700">“{item.quote}”</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="ofertas" className="px-5 py-20 sm:px-8 sm:py-28">
         <div className="mx-auto max-w-6xl">
           <SectionHeading eyebrow="Escolha seu acesso" title="Escolha como você quer começar" description="Pagamento único · Acesso imediato · Sem mensalidade" />
@@ -324,25 +355,6 @@ function Index() {
           </div>
           <div id="checkout" className="mt-7 rounded-2xl border border-dashed border-slate-300 bg-slate-50 px-5 py-4 text-center text-sm text-slate-500">
             Os botões estão preparados para receber os links de checkout dos planos.
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-[#f0f6f0] px-5 py-20 sm:px-8 sm:py-24">
-        <div className="mx-auto max-w-6xl">
-          <SectionHeading eyebrow="Histórias que inspiram" title="Quem já aplica, recomenda" description="Este espaço foi preparado para receber relatos verdadeiros de líderes que utilizam o material." />
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {["Líder de jovens", "Auxiliar de jovens", "Líder de célula", "Pastor de jovens"].map((role, index) => (
-              <article key={role} className="rounded-3xl border border-slate-200 bg-white p-6">
-                <div className="mb-5 flex gap-1 text-amber-400" aria-label="Área reservada para avaliação"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-                <p className="text-sm leading-6 text-slate-500">Adicione aqui um depoimento real de quem já utilizou o material, com autorização para divulgação.</p>
-                <div className="mt-6 border-t border-slate-100 pt-4">
-                  <strong className="block text-sm text-slate-900">[Nome do participante]</strong>
-                  <span className="mt-1 block text-xs text-slate-500">{role} · [Cidade/UF]</span>
-                </div>
-                <span className="mt-4 inline-flex rounded-full bg-amber-50 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-amber-800">Inserir depoimento real {index + 1}</span>
-              </article>
-            ))}
           </div>
         </div>
       </section>
