@@ -289,9 +289,6 @@ function Index() {
       <section id="depoimentos" className="bg-[#f0f6f0] px-5 py-20 sm:px-8 sm:py-24">
         <div className="mx-auto max-w-7xl">
           <SectionHeading eyebrow="Experiências de líderes" title="Quem já aplica, recomenda" description="Veja como o material pode ajudar na preparação dos encontros e na participação dos jovens." />
-          <div className="mb-8 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-3 text-center text-xs leading-5 text-amber-900">
-            Retratos ilustrativos gerados por IA — não representam a aparência real das pessoas citadas. Publique os relatos somente se forem experiências reais e autorizadas.
-          </div>
           <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {[
               { quote: "Eu passava a semana inteira pensando no que fazer. Agora escolho a dinâmica na sexta e chego tranquilo no culto. Os jovens estão participando muito mais.", name: "Alisson Rodrigues", role: "Líder de jovens", city: "Campo Grande", position: "0% 0%" },
